@@ -1,0 +1,143 @@
+[
+  {
+    "mode": "pinch",
+    "case": "nominal",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 69.63863715457376,
+    "ei": 0.00900000013411045,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "tripod",
+    "case": "nominal",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 69.63863715457376,
+    "ei": 0.00900000013411045,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "power",
+    "case": "nominal",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 69.63863715457376,
+    "ei": 0.00900000013411045,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "rotated-left",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 69.63863715457376,
+    "ei": 0.00900000013411045,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "rotated-right",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 69.63863715457376,
+    "ei": 0.00900000013411045,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "thin",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 55.21977407214778,
+    "ei": 0.008100000120699405,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "thick",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 86.03670360876126,
+    "ei": 0.009900000147521496,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "soft",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 69.63863715457376,
+    "ei": 0.00720000010728836,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "unseen-placement",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 69.63863715457376,
+    "ei": 0.00900000013411045,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "unseen-thin",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 60.75544463454203,
+    "ei": 0.007650000113993882,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  },
+  {
+    "mode": "pinch",
+    "case": "unseen-thick",
+    "length_m": 1.0,
+    "segments": 40,
+    "mass_g": 79.23434288843964,
+    "ei": 0.010350000154227016,
+    "support_or_table_near_at_reset": [
+      "support_left",
+      "support_right",
+      "table"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "pinch": {
+    "successes": 0,
+    "episodes": 4
+  },
+  "tripod": {
+    "successes": 0,
+    "episodes": 1
+  },
+  "power": {
+    "successes": 0,
+    "episodes": 1
+  }
+}

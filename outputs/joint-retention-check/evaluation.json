@@ -1,0 +1,152 @@
+[
+  {
+    "grasp": "pinch",
+    "seed": 1000116,
+    "steps": 1800,
+    "success": false,
+    "mode_compliant_steps": 1,
+    "max_lift_cm": 1.5163994391647813,
+    "left_loaded_steps": 54,
+    "right_loaded_steps": 53,
+    "max_clamp_ticks": 5,
+    "max_unsupported_hold_s": 0.0,
+    "start_on_support": true,
+    "peak_simultaneous_pads": {
+      "left": 2,
+      "right": 2
+    },
+    "max_compliant_net_lift_cm": 0.11132628585564103,
+    "cable_case": "nominal",
+    "left_clean_steps": 3,
+    "right_clean_steps": 7,
+    "left_best_geometry": 0.2545565415989861,
+    "right_best_geometry": 0.8168320739039887,
+    "clean_bilateral_dwell": false,
+    "max_clean_lift_cm": 0.0
+  },
+  {
+    "grasp": "pinch",
+    "seed": 1000116,
+    "steps": 1800,
+    "success": false,
+    "mode_compliant_steps": 0,
+    "max_lift_cm": 8.164664725142151,
+    "left_loaded_steps": 52,
+    "right_loaded_steps": 52,
+    "max_clamp_ticks": 0,
+    "max_unsupported_hold_s": 0.0,
+    "start_on_support": true,
+    "peak_simultaneous_pads": {
+      "left": 2,
+      "right": 2
+    },
+    "max_compliant_net_lift_cm": 0.0,
+    "cable_case": "unseen-placement",
+    "left_clean_steps": 8,
+    "right_clean_steps": 12,
+    "left_best_geometry": 0.37702611317911994,
+    "right_best_geometry": 0.6284983207696603,
+    "clean_bilateral_dwell": false,
+    "max_clean_lift_cm": 0.0
+  },
+  {
+    "grasp": "pinch",
+    "seed": 1000116,
+    "steps": 1800,
+    "success": false,
+    "mode_compliant_steps": 5,
+    "max_lift_cm": 5.659147255371027,
+    "left_loaded_steps": 57,
+    "right_loaded_steps": 84,
+    "max_clamp_ticks": 21,
+    "max_unsupported_hold_s": 0.0,
+    "start_on_support": true,
+    "peak_simultaneous_pads": {
+      "left": 2,
+      "right": 2
+    },
+    "max_compliant_net_lift_cm": 0.13394414537507976,
+    "cable_case": "unseen-thin",
+    "left_clean_steps": 11,
+    "right_clean_steps": 12,
+    "left_best_geometry": 0.37929014179223136,
+    "right_best_geometry": 0.7765536441042914,
+    "clean_bilateral_dwell": false,
+    "max_clean_lift_cm": 0.0
+  },
+  {
+    "grasp": "pinch",
+    "seed": 1000116,
+    "steps": 1800,
+    "success": false,
+    "mode_compliant_steps": 0,
+    "max_lift_cm": 1.5707694344727747,
+    "left_loaded_steps": 67,
+    "right_loaded_steps": 42,
+    "max_clamp_ticks": 0,
+    "max_unsupported_hold_s": 0.0,
+    "start_on_support": true,
+    "peak_simultaneous_pads": {
+      "left": 2,
+      "right": 2
+    },
+    "max_compliant_net_lift_cm": 0.0,
+    "cable_case": "unseen-thick",
+    "left_clean_steps": 0,
+    "right_clean_steps": 9,
+    "left_best_geometry": 0.14570644868149937,
+    "right_best_geometry": 0.8180398939223211,
+    "clean_bilateral_dwell": false,
+    "max_clean_lift_cm": 0.0
+  },
+  {
+    "grasp": "tripod",
+    "seed": 1000116,
+    "steps": 1800,
+    "success": false,
+    "mode_compliant_steps": 6,
+    "max_lift_cm": 1.5373789342495268,
+    "left_loaded_steps": 1488,
+    "right_loaded_steps": 25,
+    "max_clamp_ticks": 38,
+    "max_unsupported_hold_s": 0.0,
+    "start_on_support": true,
+    "peak_simultaneous_pads": {
+      "left": 3,
+      "right": 3
+    },
+    "max_compliant_net_lift_cm": 0.3040761994467914
+  },
+  {
+    "grasp": "power",
+    "seed": 1000116,
+    "steps": 1800,
+    "success": false,
+    "mode_compliant_steps": 0,
+    "max_lift_cm": 0.26532113927133505,
+    "left_loaded_steps": 0,
+    "right_loaded_steps": 0,
+    "max_clamp_ticks": 0,
+    "max_unsupported_hold_s": 0.0,
+    "start_on_support": true,
+    "peak_simultaneous_pads": {
+      "left": 0,
+      "right": 0
+    },
+    "max_compliant_net_lift_cm": 0.0,
+    "other_hand_motion_steps_while_held": {
+      "left": 0,
+      "right": 0
+    },
+    "first_hand": null,
+    "first_held": null,
+    "longest_solo_hold_s": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "grip_losses": {
+      "left": 0,
+      "right": 0
+    }
+  }
+]

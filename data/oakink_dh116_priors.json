@@ -1,0 +1,1490 @@
+{
+  "source": "oakink/OakInk-v1 (shape/oakink_shape_v2.zip, SHA256-verified)",
+  "slender_categories": [
+    "pen",
+    "toothbrush",
+    "screwdriver",
+    "knife",
+    "flashlight",
+    "wrench",
+    "scissors"
+  ],
+  "total_slender_grasps_scanned": 5834,
+  "category_counts": {
+    "pen": 653,
+    "toothbrush": 43,
+    "screwdriver": 50,
+    "knife": 4972,
+    "flashlight": 96,
+    "wrench": 4,
+    "scissors": 16
+  },
+  "modes": {
+    "pinch": {
+      "count": 2027,
+      "category_breakdown": {
+        "pen": 321,
+        "toothbrush": 25,
+        "screwdriver": 1,
+        "knife": 1670,
+        "wrench": 3,
+        "scissors": 7
+      },
+      "q_mean": [
+        1.3612,
+        0.7604,
+        0.7238,
+        0.9204,
+        0.9311,
+        0.9979
+      ],
+      "q_std": [
+        0.1018,
+        0.069,
+        0.1418,
+        0.0976,
+        0.0736,
+        0.1306
+      ],
+      "q_median": [
+        1.3449,
+        0.7564,
+        0.7266,
+        0.9322,
+        0.9387,
+        0.9672
+      ],
+      "fk_mean": {
+        "thumb_index_gap_mm": 65.65196778251529,
+        "thumb_middle_gap_mm": 52.79060222217595
+      },
+      "seeds": [
+        {
+          "q_active": [
+            1.3637,
+            0.742,
+            0.7236,
+            0.8972,
+            0.9418,
+            0.9858
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20322/hand_param.pkl",
+          "thumb_index_gap_mm": 66.24627230246715,
+          "thumb_middle_gap_mm": 54.179840753999514
+        },
+        {
+          "q_active": [
+            1.3755,
+            0.7275,
+            0.7147,
+            0.9178,
+            0.9517,
+            0.9702
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20360/hand_param.pkl",
+          "thumb_index_gap_mm": 67.0691112892901,
+          "thumb_middle_gap_mm": 53.96629511972901
+        },
+        {
+          "q_active": [
+            1.3726,
+            0.7298,
+            0.7493,
+            0.9403,
+            0.9158,
+            1.0034
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20166/hand_param.pkl",
+          "thumb_index_gap_mm": 65.96628925730913,
+          "thumb_middle_gap_mm": 53.13352020563718
+        },
+        {
+          "q_active": [
+            1.3683,
+            0.7269,
+            0.6843,
+            0.9106,
+            0.9537,
+            1.0021
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20193/hand_param.pkl",
+          "thumb_index_gap_mm": 67.89977499908966,
+          "thumb_middle_gap_mm": 54.2330207978541
+        },
+        {
+          "q_active": [
+            1.3876,
+            0.7489,
+            0.7621,
+            0.9287,
+            0.9758,
+            0.9852
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20255/hand_param.pkl",
+          "thumb_index_gap_mm": 65.16031827579103,
+          "thumb_middle_gap_mm": 52.8805378990123
+        },
+        {
+          "q_active": [
+            1.3622,
+            0.7184,
+            0.7195,
+            0.9234,
+            0.9372,
+            1.0285
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20250/hand_param.pkl",
+          "thumb_index_gap_mm": 67.08354676654781,
+          "thumb_middle_gap_mm": 54.09494332839697
+        },
+        {
+          "q_active": [
+            1.3253,
+            0.7525,
+            0.6315,
+            0.919,
+            0.9331,
+            1.0039
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/9c8302929d/s20333/hand_param.pkl",
+          "thumb_index_gap_mm": 68.2428853432666,
+          "thumb_middle_gap_mm": 53.12345505778109
+        },
+        {
+          "q_active": [
+            1.3949,
+            0.7495,
+            0.7298,
+            0.9328,
+            0.9348,
+            1.0455
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20305/hand_param.pkl",
+          "thumb_index_gap_mm": 66.1373175168528,
+          "thumb_middle_gap_mm": 52.71982343893439
+        },
+        {
+          "q_active": [
+            1.3847,
+            0.7378,
+            0.7694,
+            0.8909,
+            0.9124,
+            0.9782
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20217/hand_param.pkl",
+          "thumb_index_gap_mm": 65.261340152307,
+          "thumb_middle_gap_mm": 54.52309023019272
+        },
+        {
+          "q_active": [
+            1.3973,
+            0.75,
+            0.7521,
+            0.9558,
+            0.9623,
+            1.0243
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20352/hand_param.pkl",
+          "thumb_index_gap_mm": 65.50901733476853,
+          "thumb_middle_gap_mm": 51.93264494380317
+        },
+        {
+          "q_active": [
+            1.3668,
+            0.7198,
+            0.7333,
+            0.8948,
+            0.9227,
+            1.0195
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20275/hand_param.pkl",
+          "thumb_index_gap_mm": 66.6838957279227,
+          "thumb_middle_gap_mm": 55.01018619550369
+        },
+        {
+          "q_active": [
+            1.399,
+            0.7523,
+            0.7889,
+            0.9445,
+            0.9349,
+            1.0271
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20186/hand_param.pkl",
+          "thumb_index_gap_mm": 64.40123612264107,
+          "thumb_middle_gap_mm": 52.23382256587161
+        },
+        {
+          "q_active": [
+            1.3621,
+            0.7192,
+            0.6775,
+            0.8902,
+            0.9151,
+            0.9854
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20241/hand_param.pkl",
+          "thumb_index_gap_mm": 68.28325964095355,
+          "thumb_middle_gap_mm": 55.18863100258268
+        },
+        {
+          "q_active": [
+            1.3607,
+            0.7216,
+            0.7226,
+            0.8933,
+            0.9745,
+            1.005
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20359/hand_param.pkl",
+          "thumb_index_gap_mm": 66.88188016317362,
+          "thumb_middle_gap_mm": 55.00609707287685
+        },
+        {
+          "q_active": [
+            1.354,
+            0.7477,
+            0.6587,
+            0.9485,
+            0.9549,
+            1.0544
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/9c8302929d/s20192/hand_param.pkl",
+          "thumb_index_gap_mm": 67.85800088523182,
+          "thumb_middle_gap_mm": 52.26359587372593
+        },
+        {
+          "q_active": [
+            1.3888,
+            0.7433,
+            0.7612,
+            0.9557,
+            0.9646,
+            1.042
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20232/hand_param.pkl",
+          "thumb_index_gap_mm": 65.36957988796982,
+          "thumb_middle_gap_mm": 52.16043502723805
+        },
+        {
+          "q_active": [
+            1.3278,
+            0.7699,
+            0.6088,
+            0.9305,
+            0.9485,
+            0.9965
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/9c8302929d/s20345/hand_param.pkl",
+          "thumb_index_gap_mm": 68.38017912932246,
+          "thumb_middle_gap_mm": 52.15436209446508
+        },
+        {
+          "q_active": [
+            1.3482,
+            0.7973,
+            0.6668,
+            0.9498,
+            0.9586,
+            1.0306
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/9c8302929d/s20191/hand_param.pkl",
+          "thumb_index_gap_mm": 66.05800142204738,
+          "thumb_middle_gap_mm": 50.606864807752785
+        },
+        {
+          "q_active": [
+            1.3421,
+            0.8021,
+            0.6513,
+            0.9582,
+            0.9181,
+            0.9462
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/9c8302929d/s20276/hand_param.pkl",
+          "thumb_index_gap_mm": 66.30134433309753,
+          "thumb_middle_gap_mm": 50.16976933927032
+        },
+        {
+          "q_active": [
+            1.3526,
+            0.713,
+            0.7016,
+            0.8875,
+            0.9568,
+            1.0295
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20100/hand_param.pkl",
+          "thumb_index_gap_mm": 67.6888056905932,
+          "thumb_middle_gap_mm": 55.50394060570276
+        },
+        {
+          "q_active": [
+            1.3861,
+            0.7361,
+            0.7375,
+            0.9244,
+            0.8846,
+            1.0157
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20127/hand_param.pkl",
+          "thumb_index_gap_mm": 66.24768534013964,
+          "thumb_middle_gap_mm": 53.452691596502376
+        },
+        {
+          "q_active": [
+            1.3832,
+            0.7411,
+            0.7381,
+            0.8932,
+            0.8816,
+            0.9617
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20187/hand_param.pkl",
+          "thumb_index_gap_mm": 66.04422693446855,
+          "thumb_middle_gap_mm": 54.33313465922419
+        },
+        {
+          "q_active": [
+            1.4144,
+            0.7563,
+            0.7558,
+            0.9221,
+            0.9769,
+            1.0256
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20180/hand_param.pkl",
+          "thumb_index_gap_mm": 65.38094881993463,
+          "thumb_middle_gap_mm": 52.85580374317855
+        },
+        {
+          "q_active": [
+            1.3882,
+            0.7439,
+            0.7952,
+            0.9637,
+            0.959,
+            1.0479
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/f9147e6a99/s20266/hand_param.pkl",
+          "thumb_index_gap_mm": 64.36383355649666,
+          "thumb_middle_gap_mm": 51.870016964629045
+        },
+        {
+          "q_active": [
+            1.3809,
+            0.7391,
+            0.8501,
+            0.9402,
+            0.9368,
+            0.9315
+          ],
+          "category": "knife",
+          "source_file": "knife/S20021/83491cad60/s20259/hand_param.pkl",
+          "thumb_index_gap_mm": 62.846296745598465,
+          "thumb_middle_gap_mm": 52.81873682930743
+        },
+        {
+          "q_active": [
+            1.3868,
+            0.7261,
+            0.8112,
+            0.9514,
+            0.935,
+            0.8975
+          ],
+          "category": "knife",
+          "source_file": "knife/S20021/83491cad60/s20331/hand_param.pkl",
+          "thumb_index_gap_mm": 64.43292847033642,
+          "thumb_middle_gap_mm": 52.87942956278943
+        },
+        {
+          "q_active": [
+            1.3154,
+            0.8063,
+            0.7624,
+            0.9717,
+            0.9323,
+            0.9059
+          ],
+          "category": "knife",
+          "source_file": "knife/S20021/71a0045bd7/s20317/hand_param.pkl",
+          "thumb_index_gap_mm": 62.719405983572884,
+          "thumb_middle_gap_mm": 49.589797384011945
+        },
+        {
+          "q_active": [
+            1.3157,
+            0.7073,
+            0.7946,
+            0.8935,
+            0.9296,
+            0.9283
+          ],
+          "category": "pen",
+          "source_file": "pen/Y29040/a6c600413e/a29225/hand_param.pkl",
+          "thumb_index_gap_mm": 64.74483512609422,
+          "thumb_middle_gap_mm": 55.53805605116392
+        },
+        {
+          "q_active": [
+            1.3186,
+            0.788,
+            0.6233,
+            0.8836,
+            0.9248,
+            0.9847
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/9c8302929d/s20329/hand_param.pkl",
+          "thumb_index_gap_mm": 67.32844398538074,
+          "thumb_middle_gap_mm": 53.164714568809146
+        },
+        {
+          "q_active": [
+            1.3952,
+            0.7426,
+            0.8304,
+            0.9381,
+            0.9308,
+            0.8962
+          ],
+          "category": "knife",
+          "source_file": "knife/S20021/83491cad60/s20325/hand_param.pkl",
+          "thumb_index_gap_mm": 63.46331851533872,
+          "thumb_middle_gap_mm": 52.76961420167349
+        },
+        {
+          "q_active": [
+            1.3355,
+            0.7776,
+            0.7832,
+            0.9587,
+            0.9271,
+            0.8504
+          ],
+          "category": "knife",
+          "source_file": "knife/S20021/71a0045bd7/s20160/hand_param.pkl",
+          "thumb_index_gap_mm": 63.156845457632144,
+          "thumb_middle_gap_mm": 50.944332128608295
+        },
+        {
+          "q_active": [
+            1.3079,
+            0.7638,
+            0.5859,
+            0.9202,
+            0.9426,
+            0.9926
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/9c8302929d/s20293/hand_param.pkl",
+          "thumb_index_gap_mm": 69.06345366720916,
+          "thumb_middle_gap_mm": 52.72411165175157
+        }
+      ]
+    },
+    "tripod": {
+      "count": 2492,
+      "category_breakdown": {
+        "pen": 234,
+        "toothbrush": 10,
+        "knife": 2240,
+        "scissors": 8
+      },
+      "q_mean": [
+        1.3736,
+        0.7819,
+        0.8051,
+        1.1107,
+        1.1545,
+        1.2108
+      ],
+      "q_std": [
+        0.1181,
+        0.1004,
+        0.1216,
+        0.0852,
+        0.1174,
+        0.1142
+      ],
+      "q_median": [
+        1.3687,
+        0.7564,
+        0.822,
+        1.0974,
+        1.1325,
+        1.2104
+      ],
+      "fk_mean": {
+        "thumb_index_gap_mm": 62.788297838197145,
+        "thumb_middle_gap_mm": 45.70303716368117
+      },
+      "seeds": [
+        {
+          "q_active": [
+            1.3905,
+            0.7807,
+            0.7966,
+            1.1111,
+            1.1091,
+            1.2602
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20186/hand_param.pkl",
+          "thumb_index_gap_mm": 63.24232476203918,
+          "thumb_middle_gap_mm": 45.7437288709075
+        },
+        {
+          "q_active": [
+            1.3683,
+            0.761,
+            0.7467,
+            1.1165,
+            1.1714,
+            1.2599
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20217/hand_param.pkl",
+          "thumb_index_gap_mm": 65.04475849513338,
+          "thumb_middle_gap_mm": 46.18631204780354
+        },
+        {
+          "q_active": [
+            1.4193,
+            0.7621,
+            0.7637,
+            1.1054,
+            1.0902,
+            1.2653
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20299/hand_param.pkl",
+          "thumb_index_gap_mm": 65.02910070265769,
+          "thumb_middle_gap_mm": 46.56962880237104
+        },
+        {
+          "q_active": [
+            1.3749,
+            0.7424,
+            0.7666,
+            1.0587,
+            1.1636,
+            1.2769
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20231/hand_param.pkl",
+          "thumb_index_gap_mm": 65.09950215800846,
+          "thumb_middle_gap_mm": 48.72956674225464
+        },
+        {
+          "q_active": [
+            1.3811,
+            0.7716,
+            0.7592,
+            1.1188,
+            1.2024,
+            1.258
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20323/hand_param.pkl",
+          "thumb_index_gap_mm": 64.48909671059299,
+          "thumb_middle_gap_mm": 45.77527003418169
+        },
+        {
+          "q_active": [
+            1.3651,
+            0.742,
+            0.7293,
+            1.1008,
+            1.1928,
+            1.2406
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20147/hand_param.pkl",
+          "thumb_index_gap_mm": 66.09408382544183,
+          "thumb_middle_gap_mm": 47.33324177366314
+        },
+        {
+          "q_active": [
+            1.3779,
+            0.7638,
+            0.7618,
+            1.137,
+            1.2006,
+            1.2617
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20104/hand_param.pkl",
+          "thumb_index_gap_mm": 64.61816209295928,
+          "thumb_middle_gap_mm": 45.42733055349191
+        },
+        {
+          "q_active": [
+            1.4567,
+            0.8043,
+            0.826,
+            1.0764,
+            1.1181,
+            1.1624
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20221/hand_param.pkl",
+          "thumb_index_gap_mm": 62.41081758846205,
+          "thumb_middle_gap_mm": 46.24361284557619
+        },
+        {
+          "q_active": [
+            1.3778,
+            0.7553,
+            0.7296,
+            1.1091,
+            1.1866,
+            1.2674
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20112/hand_param.pkl",
+          "thumb_index_gap_mm": 65.80060217156208,
+          "thumb_middle_gap_mm": 46.62500208588276
+        },
+        {
+          "q_active": [
+            1.3691,
+            0.7679,
+            0.9295,
+            1.1429,
+            1.1234,
+            1.2075
+          ],
+          "category": "pen",
+          "source_file": "pen/Y29040/f85fe079df/a29241/hand_param.pkl",
+          "thumb_index_gap_mm": 59.57077175718303,
+          "thumb_middle_gap_mm": 45.0872361831825
+        },
+        {
+          "q_active": [
+            1.3755,
+            0.7427,
+            0.79,
+            1.0725,
+            1.2038,
+            1.2961
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/17e68398ec/s20189/hand_param.pkl",
+          "thumb_index_gap_mm": 64.42246292786494,
+          "thumb_middle_gap_mm": 48.26138107506633
+        },
+        {
+          "q_active": [
+            1.4343,
+            0.7685,
+            0.7601,
+            1.1433,
+            1.106,
+            1.2643
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20316/hand_param.pkl",
+          "thumb_index_gap_mm": 65.08357302514084,
+          "thumb_middle_gap_mm": 45.14430214492349
+        },
+        {
+          "q_active": [
+            1.3623,
+            0.7427,
+            0.7098,
+            1.1103,
+            1.1163,
+            1.2697
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20348/hand_param.pkl",
+          "thumb_index_gap_mm": 66.6112838806618,
+          "thumb_middle_gap_mm": 46.993894310124254
+        },
+        {
+          "q_active": [
+            1.4065,
+            0.7477,
+            0.716,
+            1.1053,
+            1.1702,
+            1.2678
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20286/hand_param.pkl",
+          "thumb_index_gap_mm": 66.70198038215341,
+          "thumb_middle_gap_mm": 47.030817240101754
+        },
+        {
+          "q_active": [
+            1.3671,
+            0.7469,
+            0.7091,
+            1.1394,
+            1.1495,
+            1.2507
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20291/hand_param.pkl",
+          "thumb_index_gap_mm": 66.54754800050958,
+          "thumb_middle_gap_mm": 45.89438811268409
+        },
+        {
+          "q_active": [
+            1.4018,
+            0.7777,
+            0.7789,
+            1.151,
+            1.2122,
+            1.2633
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20283/hand_param.pkl",
+          "thumb_index_gap_mm": 63.95220639960357,
+          "thumb_middle_gap_mm": 44.54446855934111
+        },
+        {
+          "q_active": [
+            1.3763,
+            0.7534,
+            0.8004,
+            1.0678,
+            1.1453,
+            1.3338
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/17e68398ec/s20155/hand_param.pkl",
+          "thumb_index_gap_mm": 63.8020146877042,
+          "thumb_middle_gap_mm": 48.06358871639634
+        },
+        {
+          "q_active": [
+            1.3712,
+            0.7539,
+            0.721,
+            1.1528,
+            1.1504,
+            1.2663
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20183/hand_param.pkl",
+          "thumb_index_gap_mm": 66.02669142754257,
+          "thumb_middle_gap_mm": 45.224190739482225
+        },
+        {
+          "q_active": [
+            1.3661,
+            0.7625,
+            0.9351,
+            1.1537,
+            1.0947,
+            1.2047
+          ],
+          "category": "pen",
+          "source_file": "pen/Y29040/f85fe079df/a29203/hand_param.pkl",
+          "thumb_index_gap_mm": 59.53406845986635,
+          "thumb_middle_gap_mm": 44.90736748898472
+        },
+        {
+          "q_active": [
+            1.4881,
+            0.7811,
+            0.8577,
+            1.0862,
+            1.0868,
+            1.2464
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20351/hand_param.pkl",
+          "thumb_index_gap_mm": 62.550550278438244,
+          "thumb_middle_gap_mm": 46.71225481707471
+        },
+        {
+          "q_active": [
+            1.4679,
+            0.7999,
+            0.8315,
+            1.0812,
+            1.0957,
+            1.2851
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20345/hand_param.pkl",
+          "thumb_index_gap_mm": 62.501814754153855,
+          "thumb_middle_gap_mm": 46.245176944775245
+        },
+        {
+          "q_active": [
+            1.4574,
+            0.7996,
+            0.8557,
+            1.0736,
+            1.1035,
+            1.292
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20140/hand_param.pkl",
+          "thumb_index_gap_mm": 61.73092869972685,
+          "thumb_middle_gap_mm": 46.48096153398675
+        },
+        {
+          "q_active": [
+            1.5009,
+            0.7947,
+            0.8466,
+            1.0833,
+            1.1171,
+            1.201
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20291/hand_param.pkl",
+          "thumb_index_gap_mm": 62.58948490058024,
+          "thumb_middle_gap_mm": 46.408245391591464
+        },
+        {
+          "q_active": [
+            1.3735,
+            0.7415,
+            0.6975,
+            1.1222,
+            1.1666,
+            1.2708
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20171/hand_param.pkl",
+          "thumb_index_gap_mm": 67.11284293090073,
+          "thumb_middle_gap_mm": 46.64730424405468
+        },
+        {
+          "q_active": [
+            1.4627,
+            0.8084,
+            0.8525,
+            1.0925,
+            1.0859,
+            1.2839
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20200/hand_param.pkl",
+          "thumb_index_gap_mm": 61.62247906280887,
+          "thumb_middle_gap_mm": 45.60031303007715
+        },
+        {
+          "q_active": [
+            1.4632,
+            0.8099,
+            0.8247,
+            1.0798,
+            1.0848,
+            1.2843
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20145/hand_param.pkl",
+          "thumb_index_gap_mm": 62.34899922354905,
+          "thumb_middle_gap_mm": 45.971373230730066
+        },
+        {
+          "q_active": [
+            1.4629,
+            0.8083,
+            0.8396,
+            1.0785,
+            1.0955,
+            1.2908
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20293/hand_param.pkl",
+          "thumb_index_gap_mm": 61.982989099557976,
+          "thumb_middle_gap_mm": 46.06362267133883
+        },
+        {
+          "q_active": [
+            1.365,
+            0.7441,
+            0.7591,
+            1.096,
+            1.2421,
+            1.286
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20329/hand_param.pkl",
+          "thumb_index_gap_mm": 65.16698991345666,
+          "thumb_middle_gap_mm": 47.424867615559826
+        },
+        {
+          "q_active": [
+            1.367,
+            0.7636,
+            0.7294,
+            1.1008,
+            1.241,
+            1.2575
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20364/hand_param.pkl",
+          "thumb_index_gap_mm": 65.4524699510975,
+          "thumb_middle_gap_mm": 46.62366248481099
+        },
+        {
+          "q_active": [
+            1.3479,
+            0.7214,
+            0.7677,
+            1.082,
+            1.2272,
+            1.2985
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/17e68398ec/s20333/hand_param.pkl",
+          "thumb_index_gap_mm": 65.43883090582203,
+          "thumb_middle_gap_mm": 48.651434626310994
+        },
+        {
+          "q_active": [
+            1.3869,
+            0.7738,
+            0.7165,
+            1.1413,
+            1.196,
+            1.2711
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/ebd9f06753/s20127/hand_param.pkl",
+          "thumb_index_gap_mm": 65.70134053028046,
+          "thumb_middle_gap_mm": 44.969452019905226
+        },
+        {
+          "q_active": [
+            1.5033,
+            0.7994,
+            0.85,
+            1.082,
+            1.0986,
+            1.1985
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/8e967948f3/s20246/hand_param.pkl",
+          "thumb_index_gap_mm": 62.38708404131768,
+          "thumb_middle_gap_mm": 46.31428186154353
+        }
+      ]
+    },
+    "power": {
+      "count": 1315,
+      "category_breakdown": {
+        "pen": 98,
+        "toothbrush": 8,
+        "screwdriver": 49,
+        "knife": 1062,
+        "flashlight": 96,
+        "wrench": 1,
+        "scissors": 1
+      },
+      "q_mean": [
+        1.2193,
+        0.7088,
+        0.8887,
+        1.3145,
+        1.3786,
+        1.4406
+      ],
+      "q_std": [
+        0.1067,
+        0.0927,
+        0.1973,
+        0.1001,
+        0.1313,
+        0.1294
+      ],
+      "q_median": [
+        1.1931,
+        0.6938,
+        0.9159,
+        1.3035,
+        1.3944,
+        1.4778
+      ],
+      "fk_mean": {
+        "thumb_index_gap_mm": 60.771618970746175,
+        "thumb_middle_gap_mm": 41.602370393743236
+      },
+      "seeds": [
+        {
+          "q_active": [
+            1.2378,
+            0.7586,
+            0.9194,
+            1.3288,
+            1.3774,
+            1.4739
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20335/hand_param.pkl",
+          "thumb_index_gap_mm": 58.58158682698991,
+          "thumb_middle_gap_mm": 39.39974193154754
+        },
+        {
+          "q_active": [
+            1.2554,
+            0.7473,
+            0.9605,
+            1.3156,
+            1.324,
+            1.5057
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20196/hand_param.pkl",
+          "thumb_index_gap_mm": 57.88903881412063,
+          "thumb_middle_gap_mm": 40.1897216204232
+        },
+        {
+          "q_active": [
+            1.2383,
+            0.6818,
+            0.903,
+            1.398,
+            1.453,
+            1.4837
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/62a0c51bbd/s20128/hand_param.pkl",
+          "thumb_index_gap_mm": 61.37477478597791,
+          "thumb_middle_gap_mm": 40.08558848661552
+        },
+        {
+          "q_active": [
+            1.2415,
+            0.7683,
+            0.8778,
+            1.2766,
+            1.3025,
+            1.4495
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20223/hand_param.pkl",
+          "thumb_index_gap_mm": 59.59861178252426,
+          "thumb_middle_gap_mm": 40.69531094455097
+        },
+        {
+          "q_active": [
+            1.2617,
+            0.7713,
+            0.9214,
+            1.3171,
+            1.3675,
+            1.5669
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20218/hand_param.pkl",
+          "thumb_index_gap_mm": 58.440009901895756,
+          "thumb_middle_gap_mm": 39.31895877746492
+        },
+        {
+          "q_active": [
+            1.2724,
+            0.7747,
+            0.9188,
+            1.3293,
+            1.3501,
+            1.4132
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20115/hand_param.pkl",
+          "thumb_index_gap_mm": 58.54658016325567,
+          "thumb_middle_gap_mm": 38.82990887339371
+        },
+        {
+          "q_active": [
+            1.2603,
+            0.7793,
+            0.9323,
+            1.38,
+            1.4121,
+            1.4771
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20168/hand_param.pkl",
+          "thumb_index_gap_mm": 57.87008440258841,
+          "thumb_middle_gap_mm": 37.14410964856897
+        },
+        {
+          "q_active": [
+            1.3119,
+            0.6574,
+            0.8084,
+            1.3459,
+            1.3814,
+            1.5137
+          ],
+          "category": "flashlight",
+          "source_file": "flashlight/C23001/9b7c1dafcc/o23114/hand_param.pkl",
+          "thumb_index_gap_mm": 65.85011853587777,
+          "thumb_middle_gap_mm": 42.45128665401614
+        },
+        {
+          "q_active": [
+            1.3086,
+            0.6608,
+            0.79,
+            1.3261,
+            1.3689,
+            1.5423
+          ],
+          "category": "flashlight",
+          "source_file": "flashlight/C23001/9b7c1dafcc/o23111/hand_param.pkl",
+          "thumb_index_gap_mm": 66.26554486403501,
+          "thumb_middle_gap_mm": 42.922806561211566
+        },
+        {
+          "q_active": [
+            1.3106,
+            0.659,
+            0.776,
+            1.3209,
+            1.3675,
+            1.54
+          ],
+          "category": "flashlight",
+          "source_file": "flashlight/C23001/9b7c1dafcc/o23105/hand_param.pkl",
+          "thumb_index_gap_mm": 66.76259176975344,
+          "thumb_middle_gap_mm": 43.14123393228162
+        },
+        {
+          "q_active": [
+            1.0854,
+            0.6046,
+            0.849,
+            1.3265,
+            1.432,
+            1.4558
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/c2474c49f3/s20113/hand_param.pkl",
+          "thumb_index_gap_mm": 63.75567292971303,
+          "thumb_middle_gap_mm": 45.43320460585419
+        },
+        {
+          "q_active": [
+            1.2708,
+            0.813,
+            0.9356,
+            1.3318,
+            1.3803,
+            1.4661
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20241/hand_param.pkl",
+          "thumb_index_gap_mm": 56.95593529514402,
+          "thumb_middle_gap_mm": 37.4794394110369
+        },
+        {
+          "q_active": [
+            1.2782,
+            0.8098,
+            0.9544,
+            1.2926,
+            1.3482,
+            1.4846
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/hand_param.pkl",
+          "thumb_index_gap_mm": 56.58066787075158,
+          "thumb_middle_gap_mm": 38.81181232316396
+        },
+        {
+          "q_active": [
+            1.2147,
+            0.6317,
+            0.9322,
+            1.4074,
+            1.4758,
+            1.3877
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/fe8626ce73/s20117/hand_param.pkl",
+          "thumb_index_gap_mm": 61.74838082328126,
+          "thumb_middle_gap_mm": 41.70716210786118
+        },
+        {
+          "q_active": [
+            1.2962,
+            0.6693,
+            1.0314,
+            1.3957,
+            1.4494,
+            1.4327
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/fe8626ce73/s20298/hand_param.pkl",
+          "thumb_index_gap_mm": 58.61604532402826,
+          "thumb_middle_gap_mm": 40.57029287682909
+        },
+        {
+          "q_active": [
+            1.204,
+            0.6207,
+            0.9524,
+            1.3361,
+            1.2969,
+            1.3352
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/62a0c51bbd/s20333/hand_param.pkl",
+          "thumb_index_gap_mm": 61.334001950303666,
+          "thumb_middle_gap_mm": 44.19589892986653
+        },
+        {
+          "q_active": [
+            1.1332,
+            0.6084,
+            0.861,
+            1.2177,
+            1.4429,
+            1.57
+          ],
+          "category": "flashlight",
+          "source_file": "flashlight/C23001/f744dd2334/o23107/hand_param.pkl",
+          "thumb_index_gap_mm": 63.780417620906874,
+          "thumb_middle_gap_mm": 48.50933782316385
+        },
+        {
+          "q_active": [
+            1.1882,
+            0.7613,
+            0.6876,
+            1.3467,
+            1.4445,
+            1.57
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/2184c41d4e/s20191/hand_param.pkl",
+          "thumb_index_gap_mm": 65.04721761428715,
+          "thumb_middle_gap_mm": 38.80894704138429
+        },
+        {
+          "q_active": [
+            1.066,
+            0.5962,
+            0.8515,
+            1.2901,
+            1.4139,
+            1.4307
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/c2474c49f3/s20257/hand_param.pkl",
+          "thumb_index_gap_mm": 63.73005191704073,
+          "thumb_middle_gap_mm": 46.93420913942404
+        },
+        {
+          "q_active": [
+            1.2258,
+            0.7442,
+            0.8468,
+            1.254,
+            1.2119,
+            1.4231
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20239/hand_param.pkl",
+          "thumb_index_gap_mm": 61.07237013271521,
+          "thumb_middle_gap_mm": 42.25265002028867
+        },
+        {
+          "q_active": [
+            1.0625,
+            0.5977,
+            0.8255,
+            1.3187,
+            1.4153,
+            1.4471
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/c2474c49f3/s20215/hand_param.pkl",
+          "thumb_index_gap_mm": 64.4926026404833,
+          "thumb_middle_gap_mm": 46.0214641607711
+        },
+        {
+          "q_active": [
+            1.2654,
+            0.7711,
+            0.9166,
+            1.2959,
+            1.2202,
+            1.4556
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20304/hand_param.pkl",
+          "thumb_index_gap_mm": 58.63151113075155,
+          "thumb_middle_gap_mm": 39.98563509478202
+        },
+        {
+          "q_active": [
+            1.2254,
+            0.7471,
+            0.638,
+            1.3303,
+            1.3936,
+            1.57
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/2184c41d4e/s20136/hand_param.pkl",
+          "thumb_index_gap_mm": 67.33139943205649,
+          "thumb_middle_gap_mm": 39.76243767585665
+        },
+        {
+          "q_active": [
+            1.1616,
+            0.6447,
+            1.0026,
+            1.2475,
+            1.3255,
+            1.3006
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/393594a5be/a20508/hand_param.pkl",
+          "thumb_index_gap_mm": 58.496255447300314,
+          "thumb_middle_gap_mm": 46.129336248204154
+        },
+        {
+          "q_active": [
+            1.2975,
+            0.8131,
+            0.9313,
+            1.3564,
+            1.3923,
+            1.5276
+          ],
+          "category": "knife",
+          "source_file": "knife/S20005/21bca060e5/s20356/hand_param.pkl",
+          "thumb_index_gap_mm": 57.393072971041164,
+          "thumb_middle_gap_mm": 36.73973848463606
+        },
+        {
+          "q_active": [
+            1.1657,
+            0.643,
+            1.0417,
+            1.297,
+            1.2974,
+            1.3062
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/393594a5be/s20141/hand_param.pkl",
+          "thumb_index_gap_mm": 57.39720247062487,
+          "thumb_middle_gap_mm": 44.63367824282668
+        },
+        {
+          "q_active": [
+            1.1896,
+            0.5902,
+            0.8318,
+            1.321,
+            1.2904,
+            1.3463
+          ],
+          "category": "knife",
+          "source_file": "knife/C20001/62a0c51bbd/s20194/hand_param.pkl",
+          "thumb_index_gap_mm": 65.93491256638113,
+          "thumb_middle_gap_mm": 45.826794405021175
+        },
+        {
+          "q_active": [
+            1.2691,
+            0.7084,
+            1.0216,
+            1.3472,
+            1.57,
+            1.5539
+          ],
+          "category": "knife",
+          "source_file": "knife/S20001/46b07d5647/s20358/hand_param.pkl",
+          "thumb_index_gap_mm": 57.38099084138534,
+          "thumb_middle_gap_mm": 40.58671770669355
+        },
+        {
+          "q_active": [
+            1.1884,
+            0.6507,
+            1.0639,
+            1.2732,
+            1.2792,
+            1.3169
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/393594a5be/s20352/hand_param.pkl",
+          "thumb_index_gap_mm": 56.784876380477634,
+          "thumb_middle_gap_mm": 45.040539378271426
+        },
+        {
+          "q_active": [
+            1.0552,
+            0.6032,
+            0.8785,
+            1.3247,
+            1.4573,
+            1.4085
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/c2474c49f3/s20233/hand_param.pkl",
+          "thumb_index_gap_mm": 62.50048907181777,
+          "thumb_middle_gap_mm": 45.66796999356509
+        },
+        {
+          "q_active": [
+            1.1277,
+            0.5734,
+            0.8721,
+            1.234,
+            1.3431,
+            1.57
+          ],
+          "category": "flashlight",
+          "source_file": "flashlight/C23001/f744dd2334/o23100/hand_param.pkl",
+          "thumb_index_gap_mm": 64.49068286421794,
+          "thumb_middle_gap_mm": 49.32948124961796
+        },
+        {
+          "q_active": [
+            1.0713,
+            0.6108,
+            0.8686,
+            1.3893,
+            1.4686,
+            1.5103
+          ],
+          "category": "knife",
+          "source_file": "knife/S20022/c2474c49f3/s20247/hand_param.pkl",
+          "thumb_index_gap_mm": 62.76176240975702,
+          "thumb_middle_gap_mm": 43.43654385311126
+        }
+      ]
+    }
+  }
+}

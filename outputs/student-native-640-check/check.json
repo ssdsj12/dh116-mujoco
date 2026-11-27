@@ -1,0 +1,30 @@
+{
+  "teacher_profile": "joint_retention",
+  "bc_frames": 24,
+  "dagger_frames": 24,
+  "eval_steps_per_episode": 8,
+  "conv_input_shapes": [
+    [
+      1,
+      3,
+      480,
+      640
+    ],
+    [
+      8,
+      3,
+      480,
+      640
+    ]
+  ],
+  "loss_bc": [
+    0.07125861942768097,
+    0.12599434703588486
+  ],
+  "loss_dagger": [
+    0.02165127235154311,
+    0.012734538409858942
+  ],
+  "cuda_peak_allocated_mib": 398.201171875,
+  "cached_frame_bytes": 7114849
+}

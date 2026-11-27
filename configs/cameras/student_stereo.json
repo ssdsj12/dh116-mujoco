@@ -1,0 +1,163 @@
+{
+  "version": "dh116-stereo-optical-v1",
+  "width": 640,
+  "height": 480,
+  "baseline_m": 0.08,
+  "K_left": [
+    [
+      343.1579872078984,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      343.1579872078984,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "K_right": [
+    [
+      343.1579872078984,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      343.1579872078984,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_world_left": [
+    [
+      0.0,
+      0.7808688094430303,
+      -0.6246950475544244,
+      0.75
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.04
+    ],
+    [
+      0.0,
+      -0.6246950475544244,
+      -0.7808688094430303,
+      0.7849999999999999
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_world_right": [
+    [
+      0.0,
+      0.7808688094430303,
+      -0.6246950475544244,
+      0.75
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.04
+    ],
+    [
+      0.0,
+      -0.6246950475544244,
+      -0.7808688094430303,
+      0.7849999999999999
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_left": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "distortion_right": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rectified": true,
+  "enabled_by_default": false,
+  "rgb_layout": "BCHW_float_0_1_RGB",
+  "optical_axes": "X_right_Y_down_Z_forward",
+  "horizontal_fov_degrees": 86.0,
+  "intended_distance_m": [
+    0.5,
+    0.8
+  ],
+  "depth_range_m": [
+    0.2,
+    1.2
+  ],
+  "disparity_range_px": [
+    8,
+    192
+  ],
+  "baseline_rationale": "Parallel fixed rig centered over the supported rod. Optical +X is world +Y. The 80 mm baseline and 86 degree horizontal field of view frame both original hands and supports.",
+  "native_qualification": "pending current rig native geometry and accuracy checks",
+  "profile_version": "dh116-stereo-camera-resolution-v2",
+  "profile_name": "640x480_fixed_first_person",
+  "default_accuracy_profile": true,
+  "resolution_mode": "native_camera_rerender_not_image_resize",
+  "source_rig_calibration_sha256": "c3732a4a19bac84eab51cc5a1e321598dd38bb2069fb21313b7dfb5b5fd599a1",
+  "depth_estimator": {
+    "method": "blockmatch",
+    "min_disparity": 8,
+    "max_disparity": 192,
+    "block_size": 5,
+    "min_depth_m": 0.2,
+    "max_depth_m": 1.2,
+    "lr_tolerance_px": 1.0,
+    "texture_threshold": 0.001,
+    "uniqueness_threshold": 0.05,
+    "rectify": false,
+    "subpixel": true,
+    "image_processing_batch_size": 1
+  },
+  "resource_limits": {
+    "max_width": 2048,
+    "max_height": 1536,
+    "max_readback_bytes": 1073741824,
+    "allow_resource_override": false
+  },
+  "disparity_budget": {
+    "near_disparity_px": 137.26319488315934,
+    "far_disparity_px": 22.877199147193227,
+    "suggested_min_disparity": 14,
+    "suggested_max_disparity": 160
+  },
+  "matcher_resource_policy": "stream_one_disparity_plane;image_processing_batch_size bounds image intermediates;never_hidden_downsample",
+  "calibration_sha256": "c3732a4a19bac84eab51cc5a1e321598dd38bb2069fb21313b7dfb5b5fd599a1",
+  "scene_center_m": [
+    0.43,
+    0.0,
+    0.365
+  ]
+}

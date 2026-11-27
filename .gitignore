@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.env
+*.log
+MUJOCO_LOG.TXT
+/work/
+/outputs/
+/checkpoints/

@@ -1,0 +1,14 @@
+data/**
+data2/**
+assets/**
+build/**
+temp/**
+tmp/**
+
+
+.vscode/**
+
+**/__pycache__/**
+**/__MACOSC/**
+
+*.egg-info/**
