@@ -1,0 +1,170 @@
+{
+  "task": "one_hand_peg_routing",
+  "peg_center_xyz_m": [
+    -0.09399999999999999,
+    0.025,
+    0.263
+  ],
+  "loaded_peg_steps": {
+    "draw_ready": 1599,
+    "pull": 6140,
+    "hold": 1913
+  },
+  "table_contact_steps": {},
+  "hold_min_wrap_deg": 19.3202947660937,
+  "hold_max_wrap_deg": 19.56447392264111,
+  "peg_penetration_mm": 0.0,
+  "reason": "completed",
+  "events": {
+    "pinch": 0.0,
+    "raise_right": 3.1333333333333333,
+    "approach": 4.5,
+    "close": 5.1,
+    "regrasp": 11.0,
+    "raise_both": 16.6,
+    "anchor_setup": 23.6,
+    "draw_ready": 25.316666666666666,
+    "pull": 26.616666666666667,
+    "hold": 29.833333333333332
+  },
+  "elapsed_s": 30.833333333333332,
+  "stage": "hold",
+  "parameters": {
+    "record": false,
+    "record_demo": false,
+    "record_stereo": true,
+    "stereo_stride": 6,
+    "hold_seconds": 1.0,
+    "seed": 116,
+    "angle": -15.0,
+    "right_extra": 170.0,
+    "re_y": 255.0,
+    "follow": 1.0,
+    "pre": 0.03,
+    "reach": 0.0,
+    "seat": 2.0,
+    "ly": -60.0,
+    "ry": -75.0,
+    "start_z": 40.0,
+    "under": 15.0,
+    "approach_speed": 180.0,
+    "close_rate": 1.5,
+    "lift": 110.0,
+    "rate": 48.0,
+    "extra": 240.0,
+    "slack": 55.0,
+    "stroke": 30.0,
+    "firm": 5.0,
+    "gain": 0.0013,
+    "length": 178.0,
+    "row": 0.0,
+    "column": 0.5,
+    "advance": 72.0,
+    "place_speed": 13.0,
+    "left_drop": 57.0,
+    "right_drop": 41.0,
+    "left_in": 29.0,
+    "right_in": 31.0,
+    "board_lift": 33.0,
+    "one_hand": true,
+    "relax": true,
+    "second_row": 0.0,
+    "second_column": 2.5,
+    "second_length": 164.0,
+    "first_radius": 13.0,
+    "second_radius": 11.0,
+    "second_side": -1,
+    "draw_y": 37.0,
+    "routing_firm": 9.0,
+    "lift_standoff": 36.0,
+    "board_backset": 20.0,
+    "anchor_dx": -12.0,
+    "anchor_drop": -10.0,
+    "anchor_dy": 10.0
+  },
+  "power_lost_steps_by_phase": {},
+  "peak_penetration_mm": 0.0,
+  "missing_power_steps": 0,
+  "min_enclosing_fingers": 4,
+  "right_missing_pad_steps": 2,
+  "min_right_pad_load_n": 0.0,
+  "physics_dt_s": 0.0005208333333333333,
+  "physics_steps": {
+    "draw_ready": 2496,
+    "pull": 6176,
+    "hold": 1920
+  },
+  "wire_touched_table_during_pull": false,
+  "right_material_travel_relative_to_left_wrist_mm": 4.450936014815388,
+  "right_wrist_travel_mm": 5.595852846020655,
+  "span_gain_mm": -3.117160909719259,
+  "left_palm_axial_feed_mm": -2.6225104807950927,
+  "max_left_palm_axial_feed_mm": 2.6225104807950927,
+  "tracked_material_stations_m": [
+    0.43898152760656256,
+    0.7511007610749434
+  ],
+  "minimum_held_travel_mm": 4.450936014815388,
+  "clearance_at_pull_start_mm": 60.44864345323532,
+  "min_clearance_mm": 38.1778353047766,
+  "hold_s": 1.0,
+  "left_wrist_drift_mm": 2.329898190859585,
+  "success": true,
+  "peg_centers_xyz_m": [
+    [
+      -0.09399999999999999,
+      0.025,
+      0.263
+    ],
+    [
+      -0.10099999999999999,
+      0.125,
+      0.263
+    ]
+  ],
+  "peg_horizontal_spacing_mm": 100.0,
+  "whole_wire_lift_confirmed_s": 23.6,
+  "first_wire_contact_by_peg_s": {
+    "1": 25.780729166653142,
+    "2": 25.893749999986373
+  },
+  "peg_contact_physics_steps_before_lift": 0,
+  "lift_then_route": true,
+  "required_side": [
+    "above",
+    "below"
+  ],
+  "loaded_steps_by_peg": {
+    "1": {
+      "draw_ready": 1599,
+      "pull": 6140,
+      "hold": 1913
+    },
+    "2": {
+      "draw_ready": 664,
+      "pull": 5473,
+      "hold": 1915
+    }
+  },
+  "first_loaded_after_anchor_s": {
+    "1": 25.780729166653142,
+    "2": 25.893749999986373
+  },
+  "correct_side_hold_steps": [
+    1920,
+    1920
+  ],
+  "right_pad_separation_steps": 0,
+  "right_tip_load_gap_s": 0.0010416666666666667,
+  "right_wrist_displacement_xyz_mm": [
+    -42.648031896690334,
+    5.591288165089775,
+    -0.7970300514622553
+  ],
+  "demonstration": {
+    "format_version": 1,
+    "actions": 1850,
+    "states": 1851,
+    "stereo_pairs": 309
+  }
+}
